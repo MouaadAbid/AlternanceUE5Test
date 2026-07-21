@@ -126,4 +126,4 @@ py "Scripts/CreateDroneEnhancedInputAssets.py"
 
 ---
 
-*Évaluation technique — garder le projet simple, lisible et défendable à l’oral.*
+
