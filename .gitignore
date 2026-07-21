@@ -1,0 +1,32 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# IDE / OS
+.vs/
+.idea/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.opendb
+*.xcworkspace
+*.xcodeproj
+.DS_Store
+Thumbs.db
+
+# Compiled
+*.pdb
+*.dll
+*.exe
+*.so
+*.dylib
+*.app
+
+# Local
+*.log
+.vscode/
+.cursor/
